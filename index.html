@@ -1,0 +1,3137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyo Shaad — Authentic Bangladeshi Comfort Food in Central, Hong Kong</title>
+<meta name="description" content="Priyo Shaad serves authentic, slow-cooked Bangladeshi home-style food in Central, Hong Kong. Street food, curries, dal, breads. Halal-friendly. 6 minutes from Sheung Wan MTR. Book a table.">
+<meta name="keywords" content="Bangladeshi restaurant Hong Kong, Central restaurant, Halal food Hong Kong, curry, fuchka, kala bhuna, Priyo Shaad">
+<meta name="author" content="Priyo Shaad">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Priyo Shaad — A taste of Bangladesh in Central, Hong Kong">
+<meta property="og:description" content="Slow-cooked Bangladeshi comfort food. Halal-friendly. Vegan and meat-lovers welcome. 6 minutes from Sheung Wan MTR.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:url" content="https://priyoshaad.example">
+<meta property="og:locale" content="en_HK">
+<meta property="og:locale:alternate" content="zh_HK">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Priyo Shaad — Authentic Bangladeshi Comfort Food in Central, Hong Kong">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=1200&h=630&q=80">
+
+<!-- TODO: Owner — replace favicon with real logo. Current is inline SVG placeholder. -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231c3a2e'/><text x='50' y='68' font-size='60' text-anchor='middle' fill='%23d4a017' font-family='serif'>প</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Schema: Restaurant / LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Priyo Shaad",
+  "cuisine": "Bangladeshi",
+  "description": "Authentic Bangladeshi home-style comfort food in Central, Hong Kong. Street food, curries, dal, breads. Halal-friendly.",
+  "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=1200&h=630&q=80",
+  "priceRange": "$$",
+  "servesCuisine": ["Bangladeshi", "South Asian", "Halal"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "G/F, 29 Aberdeen Street",
+    "addressLocality": "Central",
+    "addressRegion": "Hong Kong Island",
+    "addressCountry": "HK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 22.2836,
+    "longitude": 114.1512
+  },
+  "telephone": "+852-0000-0000",
+  "url": "https://priyoshaad.example",
+  "acceptsReservations": "True",
+  "menu": "https://priyoshaad.example#menu",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday"], "opens": "11:30", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday"], "opens": "17:30", "closes": "21:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "11:30", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "17:30", "closes": "21:30" }
+  ],
+  "paymentAccepted": "Credit Card, Alipay, WeChat Pay, PayMe, Cash",
+  "hasMenu": {
+    "@type": "Menu",
+    "hasMenuSection": [
+      { "@type": "MenuSection", "name": "Signature Street Food" },
+      { "@type": "MenuSection", "name": "Vegetables & Dal" },
+      { "@type": "MenuSection", "name": "Meat" },
+      { "@type": "MenuSection", "name": "Seafood" },
+      { "@type": "MenuSection", "name": "Rice & Breads" },
+      { "@type": "MenuSection", "name": "Dessert & Drinks" }
+    ]
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root {
+  --forest: #1c3a2e;
+  --forest-deep: #122620;
+  --forest-soft: #2d5142;
+  --turmeric: #d4a017;
+  --turmeric-light: #e8c062;
+  --spice: #8b2c1f;
+  --spice-light: #b54833;
+  --cream: #f7f1e6;
+  --paper: #faf6ee;
+  --charcoal: #1a1a1a;
+  --ink: #252220;
+  --muted: #6b6356;
+  --line: #d9cfb8;
+  --line-soft: #e8dfc9;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-bengali: 'Noto Serif Bengali', serif;
+
+  --container: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --radius: 2px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+
+::selection { background: var(--turmeric); color: var(--forest-deep); }
+
+/* Bengali brand mark */
+.bengali { font-family: var(--font-bengali); font-weight: 500; }
+
+/* Display headings */
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.display em {
+  font-style: italic;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  color: var(--spice);
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--turmeric);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.eyebrow::before {
+  content: "";
+  width: 24px; height: 1px;
+  background: var(--turmeric);
+}
+
+/* ============================================================
+   ALPANA / DECORATIVE SVG PATTERN
+   ============================================================ */
+.alpana-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%231c3a2e' stroke-width='0.6' opacity='0.18'%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Ccircle cx='60' cy='60' r='6'/%3E%3Cpath d='M60 30 L66 54 L60 60 L54 54 Z'/%3E%3Cpath d='M60 90 L66 66 L60 60 L54 66 Z'/%3E%3Cpath d='M30 60 L54 66 L60 60 L54 54 Z'/%3E%3Cpath d='M90 60 L66 66 L60 60 L66 54 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* ============================================================
+   NOTICE BAR (admin-editable)
+   ============================================================ */
+.notice-bar {
+  background: var(--forest-deep);
+  color: var(--cream);
+  font-size: 0.82rem;
+  text-align: center;
+  padding: 0.55rem 1rem;
+  letter-spacing: 0.02em;
+}
+.notice-bar strong { color: var(--turmeric-light); font-weight: 600; }
+.notice-bar a { text-decoration: underline; text-underline-offset: 3px; }
+/* TODO: Owner — edit this notice via CMS for holiday hours / special announcements */
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 246, 238, 0.92);
+  backdrop-filter: saturate(140%) blur(10px);
+  -webkit-backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.nav-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0.9rem var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.brand-mark {
+  width: 38px; height: 38px;
+  background: var(--forest);
+  color: var(--turmeric);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-bengali);
+  font-size: 1.35rem;
+  border-radius: 2px;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.brand-text .en {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+.brand-text .bn {
+  font-family: var(--font-bengali);
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+.nav-links a {
+  font-size: 0.9rem;
+  color: var(--ink);
+  position: relative;
+  padding: 0.3rem 0;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--spice); }
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -2px;
+  width: 0; height: 1px;
+  background: var(--spice);
+  transition: width 0.3s ease;
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.75rem 1.4rem;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  text-align: center;
+  justify-content: center;
+}
+.btn-primary {
+  background: var(--spice);
+  color: var(--cream);
+}
+.btn-primary:hover { background: var(--forest-deep); }
+.btn-secondary {
+  background: transparent;
+  color: var(--forest-deep);
+  border-color: var(--forest-deep);
+}
+.btn-secondary:hover { background: var(--forest-deep); color: var(--cream); }
+.btn-tertiary {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.btn-tertiary:hover { border-color: var(--spice); color: var(--spice); }
+.btn-turmeric {
+  background: var(--turmeric);
+  color: var(--forest-deep);
+}
+.btn-turmeric:hover { background: var(--forest-deep); color: var(--turmeric); }
+
+.btn-lg { padding: 0.95rem 1.8rem; font-size: 0.95rem; }
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  color: var(--ink);
+}
+.nav-toggle svg { width: 26px; height: 26px; }
+
+@media (max-width: 980px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: block; }
+  .nav-cta .btn-secondary { display: none; }
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: var(--paper);
+  padding: 5rem 2rem 2rem;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--forest-deep);
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 1rem;
+}
+.mobile-menu-close {
+  position: absolute;
+  top: 1.5rem; right: 1.5rem;
+  background: none; border: none;
+  font-size: 2rem; color: var(--ink);
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  padding: clamp(3rem, 6vw, 5rem) var(--gutter) clamp(4rem, 8vw, 6rem);
+  overflow: hidden;
+}
+.hero-grid {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  position: relative;
+}
+.hero-copy { position: relative; z-index: 2; }
+.hero-copy h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 1.5rem 0 1.5rem;
+  color: var(--forest-deep);
+}
+.hero-copy h1 .accent {
+  font-style: italic;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  color: var(--spice);
+}
+.hero-copy .lede {
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
+  line-height: 1.7;
+  color: var(--ink);
+  max-width: 32em;
+  margin-bottom: 2rem;
+}
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.hero-meta div { display: flex; flex-direction: column; gap: 0.15rem; }
+.hero-meta strong {
+  color: var(--forest-deep);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Hero image collage */
+.hero-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+}
+.hero-img-main {
+  position: absolute;
+  inset: 0 0 8% 8%;
+  width: calc(100% - 8%);
+  height: calc(100% - 8%);
+  object-fit: cover;
+  border-radius: 2px;
+  filter: contrast(1.05) saturate(1.05);
+  box-shadow: 0 30px 60px -25px rgba(28, 58, 46, 0.4);
+}
+.hero-img-tag {
+  position: absolute;
+  bottom: 0; left: 0;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: 0.9rem 1.1rem;
+  max-width: 200px;
+  z-index: 3;
+}
+.hero-img-tag .bn {
+  font-family: var(--font-bengali);
+  font-size: 0.8rem;
+  color: var(--spice);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+.hero-img-tag .label {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--forest-deep);
+}
+.hero-img-tag .sub {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+.hero-decor {
+  position: absolute;
+  top: -5%; right: -5%;
+  width: 35%;
+  height: 35%;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-visual { max-width: 480px; margin: 0 auto; width: 100%; }
+}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust {
+  background: var(--forest-deep);
+  color: var(--cream);
+  padding: 2.5rem var(--gutter);
+}
+.trust-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+.trust-item .icon {
+  flex-shrink: 0;
+  width: 36px; height: 36px;
+  color: var(--turmeric);
+}
+.trust-item .t-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--cream);
+  margin-bottom: 0.15rem;
+}
+.trust-item .t-sub {
+  font-size: 0.8rem;
+  color: rgba(247, 241, 230, 0.7);
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .trust-inner { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+}
+
+/* ============================================================
+   SECTION SCAFFOLDING
+   ============================================================ */
+.section {
+  padding: clamp(4rem, 8vw, 7rem) var(--gutter);
+  position: relative;
+}
+.section-inner { max-width: var(--container); margin: 0 auto; }
+.section-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: end;
+  margin-bottom: 3.5rem;
+}
+.section-header h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: var(--forest-deep);
+  margin: 1rem 0 0;
+}
+.section-header .intro {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 36em;
+}
+@media (max-width: 760px) {
+  .section-header { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+/* ============================================================
+   FEATURED DISHES
+   ============================================================ */
+.featured {
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.featured::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0;
+  width: 300px; height: 300px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23d4a017' stroke-width='0.6' opacity='0.3'%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Cpath d='M60 30 L66 54 L60 60 L54 54 Z'/%3E%3Cpath d='M60 90 L66 66 L60 60 L54 66 Z'/%3E%3Cpath d='M30 60 L54 66 L60 60 L54 54 Z'/%3E%3Cpath d='M90 60 L66 66 L60 60 L66 54 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+.featured-scroll {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(280px, 320px);
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--forest) var(--line-soft);
+}
+.featured-scroll::-webkit-scrollbar { height: 6px; }
+.featured-scroll::-webkit-scrollbar-track { background: var(--line-soft); }
+.featured-scroll::-webkit-scrollbar-thumb { background: var(--forest); }
+.dish-card {
+  scroll-snap-align: start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dish-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -20px rgba(28, 58, 46, 0.25);
+}
+.dish-card-img {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  position: relative;
+}
+.dish-card-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.dish-card:hover .dish-card-img img { transform: scale(1.04); }
+.dish-card-bn {
+  position: absolute;
+  top: 0.75rem; left: 0.75rem;
+  background: var(--forest-deep);
+  color: var(--turmeric);
+  font-family: var(--font-bengali);
+  font-size: 0.78rem;
+  padding: 0.25rem 0.6rem;
+}
+.dish-card-body {
+  padding: 1.25rem 1.25rem 1.4rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.dish-card-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--forest-deep);
+  margin: 0 0 0.4rem;
+}
+.dish-card-body .desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+.dish-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--line);
+}
+.dish-card-price {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--spice);
+  font-weight: 500;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.55rem;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  border-radius: 2px;
+}
+.tag.veg { color: var(--forest); border-color: var(--forest-soft); }
+.tag.vegan { color: #4a6b2a; border-color: #6b8a3f; background: #f0f5e8; }
+.tag.halal { color: var(--spice); border-color: var(--spice); }
+.tag.spicy { color: #b54833; border-color: #b54833; background: #fbeee9; }
+.tag.lowcarb { color: var(--turmeric); border-color: var(--turmeric); background: #fbf3df; }
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about {
+  background: var(--paper);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+.about-image {
+  position: relative;
+  aspect-ratio: 4/5;
+}
+.about-image img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: contrast(1.03) saturate(1.05);
+}
+.about-image .quote-block {
+  position: absolute;
+  bottom: -2rem; right: -2rem;
+  background: var(--forest-deep);
+  color: var(--cream);
+  padding: 1.5rem 1.6rem;
+  max-width: 280px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+.about-image .quote-block .attr {
+  display: block;
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--turmeric);
+  margin-top: 0.8rem;
+}
+.about-copy h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.08;
+  color: var(--forest-deep);
+  margin: 1rem 0 1.5rem;
+}
+.about-copy p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--ink);
+  margin-bottom: 1.2rem;
+}
+.about-copy .signature {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.about-copy .signature .name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--forest-deep);
+}
+.about-copy .signature .role {
+  font-size: 0.82rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.pillar {
+  border-left: 2px solid var(--turmeric);
+  padding-left: 1rem;
+}
+.pillar .p-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.3rem;
+}
+.pillar .p-body {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+@media (max-width: 880px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .about-image .quote-block { position: static; max-width: none; margin-top: 1rem; }
+  .about-pillars { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   MENU
+   ============================================================ */
+.menu {
+  background: var(--cream);
+  position: relative;
+}
+.menu-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.menu-filters {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.filter-btn {
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 0.7rem 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--ink);
+  border-left: 2px solid transparent;
+  margin-left: -2px;
+  transition: all 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.filter-btn:hover { color: var(--spice); }
+.filter-btn.active {
+  color: var(--forest-deep);
+  border-left-color: var(--spice);
+  font-weight: 500;
+}
+.filter-btn .count {
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.menu-search {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.menu-search input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  border-radius: 2px;
+}
+.menu-search input:focus {
+  outline: 2px solid var(--turmeric);
+  outline-offset: -1px;
+  border-color: var(--turmeric);
+}
+.menu-tags-legend {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.menu-tags-legend .legend-title {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+.legend-item {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+
+.menu-content { min-height: 400px; }
+.menu-section {
+  margin-bottom: 3.5rem;
+}
+.menu-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+.menu-section-title .en {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--forest-deep);
+}
+.menu-section-title .bn {
+  font-family: var(--font-bengali);
+  font-size: 1rem;
+  color: var(--spice);
+}
+.menu-items {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem 2.5rem;
+}
+.menu-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--line-soft);
+  align-items: start;
+}
+.menu-item-body h4 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--forest-deep);
+  margin: 0 0 0.25rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.menu-item-body h4 .bn-name {
+  font-family: var(--font-bengali);
+  font-size: 0.85rem;
+  color: var(--spice);
+  font-weight: 400;
+}
+.menu-item-body .desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0 0 0.5rem;
+}
+.menu-item-body .tags { gap: 0.3rem; }
+.menu-item-price {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--spice);
+  font-weight: 500;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.menu-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+@media (max-width: 880px) {
+  .menu-layout { grid-template-columns: 1fr; }
+  .menu-filters {
+    position: static;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 0.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .filter-btn {
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    padding: 0.5rem 0.75rem;
+    white-space: nowrap;
+    margin-left: 0;
+    margin-bottom: -2px;
+  }
+  .filter-btn.active {
+    border-left: none;
+    border-bottom-color: var(--spice);
+  }
+  .menu-search, .menu-tags-legend { display: none; }
+  .menu-items { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   RESERVATIONS
+   ============================================================ */
+.reservations {
+  background: var(--forest-deep);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.reservations .alpana-bg { opacity: 0.15; }
+.res-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+  position: relative;
+}
+.res-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  margin: 1rem 0 1.5rem;
+  color: var(--cream);
+}
+.res-copy h2 em {
+  font-style: italic;
+  color: var(--turmeric-light);
+}
+.res-copy p {
+  color: rgba(247, 241, 230, 0.8);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.res-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.res-detail {
+  border-top: 1px solid rgba(212, 160, 23, 0.3);
+  padding-top: 0.8rem;
+}
+.res-detail .label {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--turmeric);
+  margin-bottom: 0.4rem;
+}
+.res-detail .value {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--cream);
+  line-height: 1.4;
+}
+.res-detail .sub {
+  font-size: 0.78rem;
+  color: rgba(247, 241, 230, 0.6);
+  margin-top: 0.3rem;
+}
+
+.res-panel {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 2rem;
+  border: 1px solid var(--turmeric);
+}
+.res-panel h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--forest-deep);
+  margin: 0 0 0.3rem;
+}
+.res-panel .panel-sub {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+.form-row {
+  margin-bottom: 1rem;
+}
+.form-row label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  border-radius: 2px;
+  color: var(--ink);
+}
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: 2px solid var(--turmeric);
+  outline-offset: -1px;
+  border-color: var(--turmeric);
+}
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+.res-panel .btn { width: 100%; margin-top: 0.5rem; }
+.res-panel .external-link {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.res-panel .external-link a {
+  color: var(--spice);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 880px) {
+  .res-grid { grid-template-columns: 1fr; }
+  .res-details { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   DELIVERY & TAKEAWAY
+   ============================================================ */
+.delivery {
+  background: var(--paper);
+}
+.delivery-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+.delivery-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  color: var(--forest-deep);
+  margin: 1rem 0 1.5rem;
+}
+.delivery-copy p {
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+.delivery-options {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+.delivery-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 1.4rem;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  transition: all 0.25s;
+}
+.delivery-opt:hover {
+  border-color: var(--spice);
+  transform: translateX(4px);
+}
+.delivery-opt .opt-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.delivery-opt .opt-icon {
+  width: 42px; height: 42px;
+  background: var(--forest-deep);
+  color: var(--turmeric);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+.delivery-opt .opt-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--forest-deep);
+}
+.delivery-opt .opt-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.delivery-opt .arrow {
+  color: var(--spice);
+  font-size: 1.3rem;
+}
+.delivery-image {
+  position: relative;
+  aspect-ratio: 1/1;
+}
+.delivery-image img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: contrast(1.05) saturate(1.1);
+}
+.delivery-image .badge {
+  position: absolute;
+  top: 1rem; left: 1rem;
+  background: var(--spice);
+  color: var(--cream);
+  padding: 0.5rem 0.9rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+@media (max-width: 880px) {
+  .delivery-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   PHILOSOPHY / HALAL
+   ============================================================ */
+.philosophy {
+  background: var(--forest);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.philosophy .alpana-bg { opacity: 0.12; }
+.phil-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  text-align: center;
+}
+.phil-inner .eyebrow { color: var(--turmeric-light); }
+.phil-inner .eyebrow::before { background: var(--turmeric-light); }
+.phil-inner h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.05;
+  margin: 1.5rem auto 1.5rem;
+  max-width: 18ch;
+  color: var(--cream);
+}
+.phil-inner h2 em {
+  font-style: italic;
+  color: var(--turmeric-light);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+}
+.phil-inner .lede {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 50ch;
+  margin: 0 auto 3rem;
+  color: rgba(247, 241, 230, 0.85);
+}
+.phil-pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: left;
+  margin-top: 2rem;
+}
+.phil-pillar {
+  border-top: 1px solid rgba(212, 160, 23, 0.4);
+  padding-top: 1.2rem;
+}
+.phil-pillar .num {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: var(--turmeric);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+.phil-pillar .title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+}
+.phil-pillar .body {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: rgba(247, 241, 230, 0.75);
+}
+@media (max-width: 880px) {
+  .phil-pillars { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .phil-pillars { grid-template-columns: 1fr; }
+}
+
+/* Halal verification block */
+.halal-block {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: rgba(250, 246, 238, 0.06);
+  border: 1px dashed rgba(212, 160, 23, 0.4);
+  text-align: left;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.halal-block .seal {
+  width: 80px; height: 80px;
+  border: 2px solid var(--turmeric);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--turmeric);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  text-align: center;
+  line-height: 1.1;
+  padding: 0.5rem;
+}
+.halal-block .h-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--cream);
+  margin-bottom: 0.4rem;
+}
+.halal-block .h-body {
+  font-size: 0.88rem;
+  color: rgba(247, 241, 230, 0.8);
+  line-height: 1.6;
+}
+.halal-block .h-note {
+  margin-top: 0.8rem;
+  font-size: 0.78rem;
+  color: var(--turmeric-light);
+  font-style: italic;
+}
+/* TODO: Owner — upload halal certificate PDF/Image and link here. Confirm certifying body, certificate number, and validity date before publishing. */
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+.gallery {
+  background: var(--paper);
+}
+.gallery-masonry {
+  columns: 3;
+  column-gap: 1rem;
+}
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+  filter: contrast(1.03) saturate(1.05);
+}
+.gallery-item:hover img { transform: scale(1.04); }
+.gallery-item .caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(28, 38, 32, 0.85), transparent);
+  color: var(--cream);
+  padding: 1.5rem 1rem 0.8rem;
+  font-size: 0.78rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.gallery-item:hover .caption { opacity: 1; }
+.gallery-item .caption .cat {
+  color: var(--turmeric-light);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+@media (max-width: 760px) {
+  .gallery-masonry { columns: 2; }
+}
+@media (max-width: 480px) {
+  .gallery-masonry { columns: 1; }
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 38, 32, 0.95);
+  z-index: 200;
+  padding: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+}
+.lightbox-close {
+  position: absolute;
+  top: 1.5rem; right: 1.5rem;
+  background: none;
+  border: 1px solid var(--turmeric);
+  color: var(--turmeric);
+  width: 44px; height: 44px;
+  font-size: 1.5rem;
+  display: grid;
+  place-items: center;
+}
+
+/* ============================================================
+   COMMUNITY / EVENTS
+   ============================================================ */
+.community {
+  background: var(--cream);
+}
+.community-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.community-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  color: var(--forest-deep);
+  margin: 1rem 0 1.5rem;
+}
+.community-copy p {
+  margin-bottom: 1.2rem;
+  line-height: 1.7;
+}
+.event-list {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+.event-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--paper);
+  border-left: 3px solid var(--turmeric);
+}
+.event-item .date {
+  text-align: center;
+  font-family: var(--font-display);
+}
+.event-item .date .m {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--spice);
+}
+.event-item .date .d {
+  font-size: 1.8rem;
+  color: var(--forest-deep);
+  line-height: 1;
+}
+.event-item .e-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.2rem;
+}
+.event-item .e-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.community-form {
+  background: var(--paper);
+  padding: 2rem;
+  border: 1px solid var(--line);
+}
+.community-form h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--forest-deep);
+  margin: 0 0 0.3rem;
+}
+.community-form .form-sub {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 880px) {
+  .community-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   LOCATION & CONTACT
+   ============================================================ */
+.location {
+  background: var(--paper);
+}
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.location-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  color: var(--forest-deep);
+  margin: 1rem 0 1.5rem;
+}
+.contact-block {
+  margin-bottom: 1.8rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.contact-block:last-child { border-bottom: none; }
+.contact-block .label {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--turmeric);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.contact-block .value {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--forest-deep);
+  line-height: 1.5;
+}
+.contact-block .sub {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 0.4rem;
+  line-height: 1.6;
+}
+.hours-list {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+.hours-list .day {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  border-bottom: 1px dotted var(--line-soft);
+}
+.hours-list .day.closed {
+  color: var(--spice);
+}
+.hours-list .day .d-name { font-weight: 500; color: var(--ink); }
+.hours-list .day .d-time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.hours-list .day.closed .d-time { color: var(--spice); font-style: italic; }
+
+.payment-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+.payment-chip {
+  font-size: 0.78rem;
+  padding: 0.35rem 0.7rem;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.social-list {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.6rem;
+}
+.social-list a {
+  width: 40px; height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  color: var(--forest-deep);
+  transition: all 0.2s;
+}
+.social-list a:hover {
+  background: var(--forest-deep);
+  color: var(--turmeric);
+  border-color: var(--forest-deep);
+}
+.social-list svg { width: 18px; height: 18px; }
+
+.map-wrap {
+  position: relative;
+  aspect-ratio: 4/5;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.map-wrap iframe {
+  width: 100%; height: 100%;
+  border: 0;
+  filter: grayscale(0.3) sepia(0.1);
+}
+.map-overlay {
+  position: absolute;
+  bottom: 1rem; left: 1rem; right: 1rem;
+  background: var(--paper);
+  padding: 1rem;
+  border-left: 3px solid var(--spice);
+  font-size: 0.85rem;
+}
+.map-overlay .mo-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--forest-deep);
+  margin-bottom: 0.3rem;
+}
+.map-overlay .mo-sub {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+@media (max-width: 880px) {
+  .location-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq {
+  background: var(--cream);
+}
+.faq-list {
+  max-width: 820px;
+  margin: 0 auto;
+}
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+.faq-question {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--forest-deep);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.faq-question:hover { color: var(--spice); }
+.faq-question .icon {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border: 1px solid var(--forest-deep);
+  display: grid;
+  place-items: center;
+  position: relative;
+  transition: all 0.3s;
+}
+.faq-question .icon::before,
+.faq-question .icon::after {
+  content: "";
+  position: absolute;
+  background: var(--forest-deep);
+  transition: all 0.3s;
+}
+.faq-question .icon::before {
+  width: 12px; height: 1.5px;
+}
+.faq-question .icon::after {
+  width: 1.5px; height: 12px;
+}
+.faq-item.open .faq-question .icon { background: var(--spice); border-color: var(--spice); }
+.faq-item.open .faq-question .icon::before,
+.faq-item.open .faq-question .icon::after { background: var(--cream); }
+.faq-item.open .faq-question .icon::after { transform: rotate(90deg); opacity: 0; }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+.faq-answer-inner {
+  padding: 0 0 1.5rem;
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 0.95rem;
+  max-width: 60ch;
+}
+.faq-item.open .faq-answer { max-height: 400px; }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+  background: var(--forest-deep);
+  color: var(--cream);
+  padding: 4rem var(--gutter) 2rem;
+}
+.footer-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(212, 160, 23, 0.2);
+}
+.footer-brand .brand-mark { width: 48px; height: 48px; font-size: 1.7rem; margin-bottom: 1rem; }
+.footer-brand .desc {
+  font-size: 0.92rem;
+  color: rgba(247, 241, 230, 0.7);
+  line-height: 1.7;
+  max-width: 32ch;
+  margin-top: 1rem;
+}
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--turmeric);
+  margin: 0 0 1.2rem;
+  letter-spacing: 0.05em;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0; margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.footer-col a, .footer-col li {
+  font-size: 0.88rem;
+  color: rgba(247, 241, 230, 0.75);
+  transition: color 0.2s;
+}
+.footer-col a:hover { color: var(--turmeric); }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.5rem;
+  font-size: 0.78rem;
+  color: rgba(247, 241, 230, 0.5);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-bottom a { color: rgba(247, 241, 230, 0.7); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 880px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+@media (max-width: 520px) {
+  .footer-top { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   STICKY MOBILE BOOKING BAR
+   ============================================================ */
+.mobile-cta-bar {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--forest-deep);
+  border-top: 1px solid var(--turmeric);
+  padding: 0.6rem 1rem;
+  z-index: 90;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+}
+.mobile-cta-bar .btn {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  font-size: 0.85rem;
+}
+@media (max-width: 760px) {
+  .mobile-cta-bar { display: flex; }
+  body { padding-bottom: 70px; }
+}
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Focus styles for a11y */
+:focus-visible {
+  outline: 2px solid var(--turmeric);
+  outline-offset: 3px;
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     NOTICE BAR (CMS-editable)
+     TODO: Owner — update for holiday hours / special announcements
+     ============================================================ -->
+<div class="notice-bar" id="noticeBar">
+  <strong>Now serving lunch & dinner.</strong> Closed Tuesdays. Hours may vary on delivery platforms & public holidays — please confirm when booking. <a href="#reservations">Reserve →</a>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="nav" role="navigation" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Priyo Shaad home">
+      <span class="brand-mark bengali" aria-hidden="true">প</span>
+      <span class="brand-text">
+        <span class="en">Priyo Shaad</span>
+        <span class="bn bengali">প্রিয় স্বাদ</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reservations">Reservations</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#community">Events</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+85200000000" class="btn btn-tertiary" data-event="call">
+        <!-- TODO: Owner — confirm phone number -->
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call
+      </a>
+      <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" class="btn btn-primary" data-event="book_table">
+        Book a Table
+      </a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" id="navToggle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile menu">
+  <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">×</button>
+  <a href="#about">About</a>
+  <a href="#menu">Menu</a>
+  <a href="#reservations">Reservations</a>
+  <a href="#delivery">Delivery</a>
+  <a href="#philosophy">Philosophy</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#community">Events</a>
+  <a href="#contact">Contact</a>
+  <a href="#faq">FAQ</a>
+  <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" class="btn btn-primary btn-lg" style="margin-top:1rem;">Book a Table</a>
+</div>
+
+<main id="top">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">G/F, 29 Aberdeen Street · Central, Hong Kong</span>
+      <h1>
+        Authentic Bangladeshi<br>
+        <span class="accent">comfort food</span><br>
+        in the heart of Central.
+      </h1>
+      <p class="lede">
+        Slow-cooked home-style curries, street food from the lanes of Dhaka, dal tempered the way ammu made it. Real ingredients. Halal-friendly. A table set for both vegans and meat-lovers — a taste of home, six minutes from Sheung Wan MTR.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-event="book_table">
+          Book a Table
+        </a>
+        <a href="#menu" class="btn btn-secondary btn-lg" data-event="view_menu">
+          View Menu
+        </a>
+        <a href="#delivery" class="btn btn-tertiary btn-lg" data-event="order_takeaway">
+          Order Takeaway
+        </a>
+      </div>
+      <div class="hero-meta">
+        <div>
+          <strong>Lunch · 11:30–15:00</strong>
+          <span>Dinner · 17:30–21:30</span>
+        </div>
+        <div>
+          <strong>Closed Tuesdays</strong>
+          <span>Open Wed–Mon</span>
+        </div>
+        <div>
+          <strong>15 seats</strong>
+          <span>Cozy, by design</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <!-- TODO: Owner — replace with real hero photography of signature dish (Kala Bhuna or Fuchka platter) -->
+      <img class="hero-img-main" src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=800&h=1000&q=80" alt="A bowl of slow-cooked Bangladeshi beef curry with fresh coriander" loading="eager">
+      <div class="hero-img-tag">
+        <span class="bn bengali">কালা ভুনা</span>
+        <span class="label">Kala Bhuna</span>
+        <span class="sub">Slow-cooked beef, spiced reduced gravy</span>
+      </div>
+      <svg class="hero-decor" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="#d4a017" stroke-width="1" opacity="0.6">
+          <circle cx="100" cy="100" r="80"/>
+          <circle cx="100" cy="100" r="55"/>
+          <circle cx="100" cy="100" r="30"/>
+          <circle cx="100" cy="100" r="10"/>
+          <path d="M100 20 Q110 60 100 100 Q90 60 100 20 Z"/>
+          <path d="M100 180 Q110 140 100 100 Q90 140 100 180 Z"/>
+          <path d="M20 100 Q60 110 100 100 Q60 90 20 100 Z"/>
+          <path d="M180 100 Q140 110 100 100 Q140 90 180 100 Z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TRUST STRIP
+     ============================================================ -->
+<section class="trust" aria-label="Key facts">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 2 L4 7 L4 17 L12 22 L20 17 L20 7 Z"/>
+        <path d="M12 22 L12 12 M4 7 L12 12 L20 7"/>
+      </svg>
+      <div>
+        <div class="t-title">Halal-friendly</div>
+        <div class="t-sub">Certified — owner-verified</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="10" r="3"/>
+        <path d="M12 22s-8-7-8-12a8 8 0 0 1 16 0c0 5-8 12-8 12z"/>
+      </svg>
+      <div>
+        <div class="t-title">6 min from Sheung Wan MTR</div>
+        <div class="t-sub">Exit A2 · Aberdeen Street, Central</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 21h18M5 21V7l8-4 8 4v14M9 9h.01M15 9h.01M9 13h.01M15 13h.01M9 17h.01M15 17h.01"/>
+      </svg>
+      <div>
+        <div class="t-title">15-seat dining room</div>
+        <div class="t-sub">Cozy, intimate, home-style</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+      </svg>
+      <div>
+        <div class="t-title">Closed Tuesdays</div>
+        <div class="t-sub">Open Mon, Wed–Sun for lunch & dinner</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURED DISHES
+     ============================================================ -->
+<section class="section featured" id="featured">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Signature plates</span>
+        <h2>What the regulars<br>come back for.</h2>
+      </div>
+      <p class="intro">Five dishes that tell the story of a Bangladeshi kitchen — from the fuchka-wallah's cart to a Sunday lunch at home. Scroll across to see the rotation.</p>
+    </div>
+
+    <div class="featured-scroll" role="list">
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&h=450&q=80" alt="Fuchka: crispy shells with spiced tamarind water" loading="lazy">
+          <span class="dish-card-bn bengali">ফুচকা</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Fuchka</h3>
+          <p class="desc">Crispy hollow puris filled with spiced tamarind water, chickpeas, potato, coriander. The street food that defines Bangladesh.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$68</span>
+            <div class="tags">
+              <span class="tag veg">Veg</span>
+              <span class="tag spicy">Spicy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1582544627838-38345c99f035?auto=format&fit=crop&w=600&h=450&q=80" alt="Kala Bhuna: dark slow-cooked beef curry" loading="lazy">
+          <span class="dish-card-bn bengali">কালা ভুনা</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Kala Bhuna</h3>
+          <p class="desc">Slow-cooked beef in a Bangladeshi spiced reduced gravy — dark, intense, falling apart. The dish we're known for.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$158</span>
+            <div class="tags">
+              <span class="tag halal">Halal</span>
+              <span class="tag spicy">Spicy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1631292784640-2b24be784d5d?auto=format&fit=crop&w=600&h=450&q=80" alt="Shrimp Malai Curry in coconut gravy" loading="lazy">
+          <span class="dish-card-bn bengali">চিংড়ি মালাই</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Shrimp Malai Curry</h3>
+          <p class="desc">Tiger prawns in a coconut milk gravy — mild, fragrant, coastal Chittagong on a plate.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$168</span>
+            <div class="tags">
+              <span class="tag lowcarb">Low-carb</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&h=450&q=80" alt="Beguni: thin eggplant fritters" loading="lazy">
+          <span class="dish-card-bn bengali">বেগুনি</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Beguni</h3>
+          <p class="desc">Thin-sliced eggplant in gram flour batter, golden-fried. A monsoon staple, eaten with khichuri.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$52</span>
+            <div class="tags">
+              <span class="tag vegan">Vegan</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&h=450&q=80" alt="Mango Kulfi dessert" loading="lazy">
+          <span class="dish-card-bn bengali">আম কুলফি</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Mango Kulfi</h3>
+          <p class="desc">Frozen cardamom-saffron mango cream. The birthday-dessert option, when in season.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$58</span>
+            <div class="tags">
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card" role="listitem">
+        <div class="dish-card-img">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&h=450&q=80" alt="Home-style chicken curry" loading="lazy">
+          <span class="dish-card-bn bengali">মুরগির ঝোল</span>
+        </div>
+        <div class="dish-card-body">
+          <h3>Home-style Chicken Curry</h3>
+          <p class="desc">Country chicken simmered in onion-ginger-garlic gravy. The curry you'd be served at a Bangladeshi family lunch.</p>
+          <div class="dish-card-foot">
+            <span class="dish-card-price">HK$128</span>
+            <div class="tags">
+              <span class="tag halal">Halal</span>
+              <span class="tag spicy">Spicy</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT / FOUNDER STORY
+     ============================================================ -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <!-- TODO: Owner — replace with portrait of founder Rajeeb Rashid in the restaurant -->
+        <img src="https://images.unsplash.com/photo-1583394293214-28a5b42f7c3b?auto=format&fit=crop&w=800&h=1000&q=80" alt="Founder Rajeeb Rashid at Priyo Shaad" loading="lazy">
+        <div class="quote-block">
+          "We didn't want to be another fusion place. We wanted the food to taste the way it does at home — slow, honest, generous."
+          <span class="attr">— Rajeeb Rashid, Founder</span>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">Our story</span>
+        <h2>A taste of home,<br>cooked for Hong Kong.</h2>
+        <p>
+          Priyo Shaad began with a homesickness that no restaurant in Hong Kong could quite cure. Founder <strong>Rajeeb Rashid</strong> missed the food of his childhood — the fuchka-wallah on the corner, his mother's dal tempering in the afternoon, the smell of Kala Bhuna on a Friday.
+        </p>
+        <p>
+          So he built a 15-seat room on Aberdeen Street and started cooking the way he'd been taught: slowly, with whole spices, with the kind of patience that doesn't scale well but tastes right. No forced fusion. No shortcuts. Just Bangladeshi comfort food, served the way it would be at a family table in Dhaka.
+        </p>
+        <p>
+          The name <em class="bengali" style="color:var(--spice);">প্রিয় স্বাদ</em> means "dear flavour" — the flavour you keep coming back to. We hope it becomes yours.
+        </p>
+
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="p-title">No forced fusion</div>
+            <div class="p-body">We cook Bangladeshi food as it is — not adapted for palates, only for ingredients we can get fresh here.</div>
+          </div>
+          <div class="pillar">
+            <div class="p-title">Slow-cooked</div>
+            <div class="p-body">Our curries reduce for hours, not minutes. That's where the depth comes from. You can't rush it.</div>
+          </div>
+          <div class="pillar">
+            <div class="p-title">Real ingredients</div>
+            <div class="p-body">Whole spices, fresh aromatics, no MSG, no artificial colour. The food is meant to nourish, not just fill.</div>
+          </div>
+          <div class="pillar">
+            <div class="p-title">For everyone</div>
+            <div class="p-body">A serious vegetarian menu alongside the meat. Vegans, meat-lovers, halal-keepers — all at the same table.</div>
+          </div>
+        </div>
+
+        <div class="signature">
+          <div class="name">Rajeeb Rashid</div>
+          <div class="role">Founder & Cook · Priyo Shaad</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MENU
+     ============================================================ -->
+<section class="section menu" id="menu">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">The menu</span>
+        <h2>From the lanes of Dhaka<br>to a table in Central.</h2>
+      </div>
+      <p class="intro">
+        Filter by category or dietary preference. Prices in HKD. Service charge 10% (per OpenRice listing — <em>TODO: confirm with owner</em>). Some dishes are seasonal — ask staff.
+      </p>
+    </div>
+
+    <div class="menu-layout">
+      <aside class="menu-filters" aria-label="Menu filters">
+        <button class="filter-btn active" data-filter="all">All <span class="count">28</span></button>
+        <button class="filter-btn" data-filter="street">Street Food <span class="count">5</span></button>
+        <button class="filter-btn" data-filter="veg">Vegetables & Dal <span class="count">5</span></button>
+        <button class="filter-btn" data-filter="meat">Meat <span class="count">3</span></button>
+        <button class="filter-btn" data-filter="seafood">Seafood <span class="count">4</span></button>
+        <button class="filter-btn" data-filter="rice">Rice & Breads <span class="count">5</span></button>
+        <button class="filter-btn" data-filter="dessert">Dessert & Drinks <span class="count">6</span></button>
+
+        <div class="menu-search">
+          <label for="menuSearch" class="eyebrow" style="margin-bottom:0.6rem;display:block;">Search</label>
+          <input type="search" id="menuSearch" placeholder="e.g. dal, kala bhuna, vegan…" aria-label="Search menu">
+        </div>
+
+        <div class="menu-tags-legend">
+          <div class="legend-title">Dietary</div>
+          <div class="legend-item"><span class="tag veg">Veg</span> Vegetarian</div>
+          <div class="legend-item"><span class="tag vegan">Vegan</span> Vegan-friendly</div>
+          <div class="legend-item"><span class="tag halal">Halal</span> Halal</div>
+          <div class="legend-item"><span class="tag spicy">Spicy</span> Heat level</div>
+          <div class="legend-item"><span class="tag lowcarb">Low-carb</span> Lower carb</div>
+        </div>
+      </aside>
+
+      <div class="menu-content" id="menuContent">
+        <!-- Menu populated via JS for filtering; SEO-friendly static content below in noscript fallback -->
+        <noscript>
+          <p style="color:var(--muted);">Please enable JavaScript to filter the menu. The full menu is also available on our <a href="#contact">PDF menu</a>.</p>
+        </noscript>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     RESERVATIONS
+     ============================================================ -->
+<section class="section reservations" id="reservations">
+  <div class="alpana-bg"></div>
+  <div class="section-inner">
+    <div class="res-grid">
+      <div class="res-copy reveal">
+        <span class="eyebrow" style="color:var(--turmeric-light);">Reservations</span>
+        <h2>A small room.<br><em>Book ahead.</em></h2>
+        <p>
+          We have 15 seats and most nights fill up. Reservations are via Bistrochat — it takes about thirty seconds. For groups of seven or more, private dining, or buyout enquiries, use the form alongside.
+        </p>
+
+        <div class="res-details">
+          <div class="res-detail">
+            <div class="label">Lunch</div>
+            <div class="value">11:30 – 15:00</div>
+            <div class="sub">Last seating 14:00</div>
+          </div>
+          <div class="res-detail">
+            <div class="label">Dinner</div>
+            <div class="value">17:30 – 21:30</div>
+            <div class="sub">Last seating 20:30</div>
+          </div>
+          <div class="res-detail">
+            <div class="label">Dining period</div>
+            <div class="value">90 minutes</div>
+            <div class="sub">Per Bistrochat policy</div>
+          </div>
+          <div class="res-detail">
+            <div class="label">Closed</div>
+            <div class="value">Tuesdays</div>
+            <div class="sub">Open Mon, Wed–Sun</div>
+          </div>
+        </div>
+
+        <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" class="btn btn-turmeric btn-lg" data-event="book_table">
+          Book on Bistrochat →
+        </a>
+      </div>
+
+      <div class="res-panel reveal">
+        <h3>Group & private enquiries</h3>
+        <p class="panel-sub">For parties of 7+, buyouts, or special occasions. We'll reply within 24 hours.</p>
+        <form id="groupForm" novalidate>
+          <div class="form-row">
+            <label for="gName">Name *</label>
+            <input type="text" id="gName" name="name" required>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="gEmail">Email *</label>
+              <input type="email" id="gEmail" name="email" required>
+            </div>
+            <div class="form-row">
+              <label for="gPhone">Phone</label>
+              <input type="tel" id="gPhone" name="phone">
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="gDate">Preferred date</label>
+              <input type="date" id="gDate" name="date">
+            </div>
+            <div class="form-row">
+              <label for="gParty">Party size</label>
+              <select id="gParty" name="party">
+                <option>7–8</option>
+                <option>9–10</option>
+                <option>11–12</option>
+                <option>13–15 (full buyout)</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="gMsg">Notes</label>
+            <textarea id="gMsg" name="message" rows="3" placeholder="Birthday, dietary needs, seating preference…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" data-event="group_enquiry_submit">Send Enquiry</button>
+          <p class="external-block" id="formMsg" style="margin-top:1rem;font-size:0.85rem;color:var(--forest);"></p>
+        </form>
+        <p class="external-link">Prefer instant booking? <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener">Use Bistrochat →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DELIVERY & TAKEAWAY
+     ============================================================ -->
+<section class="section delivery" id="delivery">
+  <div class="section-inner">
+    <div class="delivery-grid">
+      <div class="delivery-copy reveal">
+        <span class="eyebrow">Can't come in?</span>
+        <h2>Priyo Shaad,<br>delivered.</h2>
+        <p>
+          We partner with Foodpanda and OpenRice for delivery across Central, Sheung Wan, Sai Ying Pun, and parts of Mid-Levels. Takeaway is also available — call ahead and we'll have it ready when you arrive.
+        </p>
+        <p style="font-size:0.88rem;color:var(--muted);">
+          Note: delivery hours are set by each platform and may differ from in-house hours, especially on public holidays. Please confirm on the platform before ordering.
+        </p>
+
+        <div class="delivery-options">
+          <!-- TODO: Owner — replace placeholder URLs with actual Foodpanda / OpenRice restaurant pages -->
+          <a href="https://www.foodpanda.hk/restaurant" target="_blank" rel="noopener" class="delivery-opt" data-event="order_foodpanda">
+            <div class="opt-left">
+              <div class="opt-icon">fp</div>
+              <div>
+                <div class="opt-name">Foodpanda</div>
+                <div class="opt-sub">Delivery & takeaway · Central area</div>
+              </div>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+          <a href="https://www.openrice.com/en/hongkong" target="_blank" rel="noopener" class="delivery-opt" data-event="order_openrice">
+            <div class="opt-left">
+              <div class="opt-icon">or</div>
+              <div>
+                <div class="opt-name">OpenRice</div>
+                <div class="opt-sub">Delivery & takeaway ordering</div>
+              </div>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+          <a href="tel:+85200000000" class="delivery-opt" data-event="call_takeaway">
+            <div class="opt-left">
+              <div class="opt-icon">☎</div>
+              <div>
+                <div class="opt-name">Call for takeaway</div>
+                <div class="opt-sub">Pick up at 29 Aberdeen Street</div>
+              </div>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+        </div>
+      </div>
+      <div class="delivery-image reveal">
+        <div class="badge">Takeaway</div>
+        <!-- TODO: Owner — replace with real takeaway packaging photo -->
+        <img src="https://images.unsplash.com/photo-1626776877531-fbd5a02c8023?auto=format&fit=crop&w=800&h=800&q=80" alt="Priyo Shaad takeaway packaging with Bangladeshi dishes" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PHILOSOPHY / HALAL
+     ============================================================ -->
+<section class="section philosophy" id="philosophy">
+  <div class="alpana-bg"></div>
+  <div class="phil-inner">
+    <span class="eyebrow">Real food philosophy</span>
+    <h2>Cooked the way<br>food should be —<br><em>slowly, honestly.</em></h2>
+    <p class="lede">
+      We don't market ourselves as a health restaurant. We just cook the way Bangladeshi homes have cooked for generations: whole spices, fresh aromatics, slow reduction, no MSG, no shortcuts. The result happens to be nourishing. That's not a claim — it's a side effect of doing it right.
+    </p>
+
+    <div class="phil-pillars">
+      <div class="phil-pillar">
+        <div class="num">01</div>
+        <div class="title">Natural ingredients</div>
+        <div class="body">Whole spices ground in-house. Fresh ginger, garlic, chillies. No artificial colours, no MSG, no flavour enhancers.</div>
+      </div>
+      <div class="phil-pillar">
+        <div class="num">02</div>
+        <div class="title">Slow-cooked</div>
+        <div class="body">Curries reduce for hours. Dal is tempered, not boiled. Breads are made to order. Time is an ingredient.</div>
+      </div>
+      <div class="phil-pillar">
+        <div class="num">03</div>
+        <div class="title">Comfort, not clinic</div>
+        <div class="body">This is the food of home kitchens — generous, warm, shared. Wellness through pleasure, not restriction.</div>
+      </div>
+      <div class="phil-pillar">
+        <div class="num">04</div>
+        <div class="title">Community table</div>
+        <div class="body">A serious vegetarian and vegan menu alongside the meat. Everyone eats at the same table.</div>
+      </div>
+    </div>
+
+    <div class="halal-block">
+      <div class="seal">
+        HALAL<br>FRIENDLY
+      </div>
+      <div>
+        <div class="h-title">Halal certification</div>
+        <div class="h-body">
+          Priyo Shaad is halal-friendly. Our meats are sourced from halal-certified suppliers, and we do not serve pork or alcohol on premises (BYOB applies — see FAQ).
+        </div>
+        <div class="h-note">
+          <!-- TODO: Owner — confirm halal certificate wording, certifying body, certificate number, and validity date before publishing. Upload certificate scan/PDF and link here. -->
+          Admin note: Owner to verify halal certificate details and upload documentation before this section goes live.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GALLERY
+     ============================================================ -->
+<section class="section gallery" id="gallery">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Gallery</span>
+        <h2>Inside the room,<br>inside the kitchen.</h2>
+      </div>
+      <p class="intro">Fifteen seats, one open pass, and a kitchen that smells of cumin and ghee. Click any image to enlarge.</p>
+    </div>
+
+    <div class="gallery-masonry">
+      <!-- TODO: Owner — replace all gallery images with real photography of dishes, kitchen, dining room, community events -->
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=1200&h=1500&q=80">
+        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&h=750&q=80" alt="Kala Bhuna plated on white ceramic with fresh coriander" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Dish</span>
+          Kala Bhuna, plated
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&h=900&q=80">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&h=450&q=80" alt="The 15-seat dining room at Priyo Shaad, warm lighting" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Room</span>
+          The 15-seat dining room
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=1200&h=1200&q=80">
+        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&h=600&q=80" alt="Fuchka platter with tamarind water" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Street food</span>
+          Fuchka, served six ways
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&h=1600&q=80">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&h=800&q=80" alt="Whole spices in the kitchen — cumin, coriander, cardamom" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Kitchen</span>
+          Whole spices, ground daily
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=1200&h=900&q=80">
+        <img src="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=600&h=450&q=80" alt="Naan being pulled from the tandoor" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Kitchen</span>
+          Naan, fresh from the tandoor
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1559526324-c1f275fbfa32?auto=format&fit=crop&w=1200&h=1500&q=80">
+        <img src="https://images.unsplash.com/photo-1559526324-c1f275fbfa32?auto=format&fit=crop&w=600&h=750&q=80" alt="Community dinner event at Priyo Shaad" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Community</span>
+          A regulars' night
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=1200&h=900&q=80">
+        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&h=450&q=80" alt="Dal being tempered with cumin and dried chilli in mustard oil" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Kitchen</span>
+          Dal tempering, the final note
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1631292784640-2b24be784d5d?auto=format&fit=crop&w=1200&h=1200&q=80">
+        <img src="https://images.unsplash.com/photo-1631292784640-2b24be784d5d?auto=format&fit=crop&w=600&h=600&q=80" alt="Shrimp Malai Curry in coconut gravy" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Dish</span>
+          Shrimp Malai Curry
+        </figcaption>
+      </figure>
+      <figure class="gallery-item" data-full="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=1200&h=1500&q=80">
+        <img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=600&h=750&q=80" alt="Priyo Shaad storefront on Aberdeen Street, Central" loading="lazy">
+        <figcaption class="caption">
+          <span class="cat">Place</span>
+          29 Aberdeen Street, after dark
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ============================================================
+     COMMUNITY / EVENTS
+     ============================================================ -->
+<section class="section community" id="community">
+  <div class="section-inner">
+    <div class="community-grid">
+      <div class="community-copy reveal">
+        <span class="eyebrow">Community & events</span>
+        <h2>More than a restaurant.<br>A small room that<br>knows its regulars.</h2>
+        <p>
+          Fifteen seats means we learn your name, your spice level, and which day you usually come in. We also host occasional community dinners — a fixed menu, a long table, strangers becoming regulars.
+        </p>
+        <p>
+          If you're planning a private dinner, a small celebration, a film screening, a book club, or a Bangladeshi cultural evening, the room is yours to hire after hours. Use the form to tell us what you're thinking.
+        </p>
+
+        <div class="event-list">
+          <div class="event-item">
+            <div class="date">
+              <div class="m">Nov</div>
+              <div class="d">14</div>
+            </div>
+            <div>
+              <div class="e-title">Pohela Boishakh-inspired dinner</div>
+              <div class="e-sub">Fixed 6-course menu · 7pm · HK$480/pp</div>
+            </div>
+          </div>
+          <div class="event-item">
+            <div class="date">
+              <div class="m">Dec</div>
+              <div class="d">06</div>
+            </div>
+            <div>
+              <div class="e-title">Friday community table</div>
+              <div class="e-sub">Walk-in · shared seating · 7:30pm</div>
+            </div>
+          </div>
+          <div class="event-item">
+            <div class="date">
+              <div class="m">Dec</div>
+              <div class="d">21</div>
+            </div>
+            <div>
+              <div class="e-title">Winter dal night</div>
+              <div class="e-sub">Five dals, five breads · HK$380/pp · bookings open</div>
+            </div>
+          </div>
+        </div>
+        <!-- TODO: Owner — confirm event dates, pricing, and capacity before publishing -->
+      </div>
+
+      <div class="community-form reveal">
+        <h3>Host your evening with us</h3>
+        <p class="form-sub">Tell us about your event and we'll be in touch.</p>
+        <form id="eventForm" novalidate>
+          <div class="form-row">
+            <label for="eName">Your name *</label>
+            <input type="text" id="eName" required>
+          </div>
+          <div class="form-row">
+            <label for="eEmail">Email *</label>
+            <input type="email" id="eEmail" required>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="eType">Event type</label>
+              <select id="eType">
+                <option>Private dinner</option>
+                <option>Birthday celebration</option>
+                <option>Corporate / team</option>
+                <option>Cultural event</option>
+                <option>Buyout (15 seats)</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="eGuests">Guests</label>
+              <select id="eGuests">
+                <option>Up to 8</option>
+                <option>9–12</option>
+                <option>13–15 (full buyout)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="eDate">Preferred date</label>
+            <input type="date" id="eDate">
+          </div>
+          <div class="form-row">
+            <label for="eDetails">Details</label>
+            <textarea id="eDetails" rows="4" placeholder="What are you imagining? Any dietary needs, setup, timing…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" data-event="event_enquiry_submit">Submit enquiry</button>
+          <p id="eventMsg" style="margin-top:1rem;font-size:0.85rem;color:var(--forest);"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LOCATION & CONTACT
+     ============================================================ -->
+<section class="section location" id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Find us</span>
+        <h2>G/F, 29 Aberdeen Street,<br>Central, Hong Kong.</h2>
+      </div>
+      <p class="intro">Six minutes uphill from Sheung Wan MTR Exit A2. Look for the small green-fronted shop — there's no big sign, by design.</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="location-info">
+        <div class="contact-block">
+          <div class="label">Address</div>
+          <div class="value">G/F, 29 Aberdeen Street<br>Central, Hong Kong</div>
+          <div class="sub">
+            ≈ 6 min walk from Sheung Wan MTR Exit A2. Head uphill on Bonham Strand, then right onto Aberdeen Street.
+            <br><a href="https://www.google.com/maps/dir/?api=1&destination=G%2FF,+29+Aberdeen+Street,+Central,+Hong+Kong" target="_blank" rel="noopener" style="color:var(--spice);text-decoration:underline;text-underline-offset:3px;" data-event="directions">Get directions →</a>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="label">Hours</div>
+          <div class="hours-list">
+            <div class="day"><span class="d-name">Monday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+            <div class="day closed"><span class="d-name">Tuesday</span><span class="d-time">Closed</span></div>
+            <div class="day"><span class="d-name">Wednesday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+            <div class="day"><span class="d-name">Thursday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+            <div class="day"><span class="d-name">Friday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+            <div class="day"><span class="d-name">Saturday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+            <div class="day"><span class="d-name">Sunday</span><span class="d-time">11:30–15:00 · 17:30–21:30</span></div>
+          </div>
+          <div class="sub" style="margin-top:0.8rem;">
+            Hours may vary on delivery platforms and public holidays. Please confirm when booking.
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="label">Contact</div>
+          <!-- TODO: Owner — confirm phone number, WhatsApp, and email -->
+          <div class="value">+852 0000 0000</div>
+          <div class="sub">hello@priyoshaad.example · WhatsApp +852 0000 0000</div>
+        </div>
+
+        <div class="contact-block">
+          <div class="label">Payment</div>
+          <div class="payment-list">
+            <span class="payment-chip">Visa / Mastercard</span>
+            <span class="payment-chip">Alipay</span>
+            <span class="payment-chip">WeChat Pay</span>
+            <span class="payment-chip">PayMe</span>
+            <span class="payment-chip">Cash</span>
+          </div>
+          <div class="sub" style="margin-top:0.8rem;">
+            10% service charge applies (per OpenRice listing — <em>TODO: confirm with owner</em>). BYOB allowed.
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="label">Follow</div>
+          <!-- TODO: Owner — replace with actual social media URLs -->
+          <div class="social-list">
+            <a href="#" aria-label="Instagram" data-event="social_instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" data-event="social_facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/85200000000" aria-label="WhatsApp" data-event="social_whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.47-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          title="Map showing Priyo Shaad at G/F, 29 Aberdeen Street, Central, Hong Kong"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=114.146%2C22.280%2C114.156%2C22.287&layer=mapnik&marker=22.2836%2C114.1512"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-overlay">
+          <div class="mo-title">Priyo Shaad</div>
+          <div class="mo-sub">G/F, 29 Aberdeen Street, Central<br>6 min from Sheung Wan MTR Exit A2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section class="section faq" id="faq">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">FAQ</span>
+        <h2>Good questions,<br>plain answers.</h2>
+      </div>
+      <p class="intro">If something isn't covered here, message us on WhatsApp or call the restaurant — we'll usually pick up.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Are you halal?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, Priyo Shaad is halal-friendly. Our meats come from halal-certified suppliers and we do not serve pork or alcohol on the premises. We are in the process of confirming our formal certification wording and dates — please ask staff for the latest, or check back here shortly.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do you have vegetarian and vegan options?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Plenty. Roughly a third of the menu is vegetarian, and many dishes are vegan-friendly as-is — look for the <span class="tag veg" style="display:inline-block;">Veg</span> and <span class="tag vegan" style="display:inline-block;">Vegan</span> tags on the menu. Our dal, shobji jhol, beguni, piyaju, and most bhortas are vegan when ordered without yoghurt. Tell us your preferences and we'll guide you.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Are you open on Tuesdays?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            No — we are closed every Tuesday. We're open Monday and Wednesday through Sunday for both lunch (11:30–15:00) and dinner (17:30–21:30).
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do you accept reservations?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, and we recommend it — we only have 15 seats. Bookings are made through Bistrochat at <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" style="color:var(--spice);text-decoration:underline;">book.bistrochat.com/priyo-shaad</a>. For groups of seven or more, use the enquiry form in the Reservations section.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do you deliver?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes — we partner with Foodpanda and OpenRice for delivery and takeaway. Delivery hours are set by each platform and may differ from in-house hours, especially on public holidays. Takeaway pick-up is also available by calling the restaurant directly.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Is BYOB allowed?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes — per our OpenRice listing, BYOB (Bring Your Own Beverage) is permitted. Please note we are a halal-friendly establishment, so we ask guests to be considerate. A corkage policy may apply — <em>TODO: confirm corkage fee with owner</em>.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Is there a service charge?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            A 10% service charge applies, as listed on OpenRice. <em>TODO: confirm with owner before publishing</em>. Tips above that are entirely at your discretion and go directly to the kitchen and floor team.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How spicy is the food?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Authentic Bangladeshi food carries real heat — but we can dial it down for you. Dishes marked <span class="tag spicy" style="display:inline-block;">Spicy</span> are traditionally served at full Bangladeshi heat. Tell us when ordering and we'll adjust within reason. Some dishes (Kala Bhuna in particular) lose their character if cooled too much, so we may gently suggest a side of yoghurt instead.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I host a private event?
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. The full 15-seat room is available for buyout, and we host private dinners, birthdays, and small cultural events. Use the enquiry form in the Community & Events section, or message us on WhatsApp.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-mark bengali">প</div>
+        <div class="display" style="font-size:1.5rem;color:var(--cream);">Priyo Shaad</div>
+        <div class="bengali" style="color:var(--turmeric);font-size:0.95rem;">প্রিয় স্বাদ — a taste of home</div>
+        <p class="desc">Authentic Bangladeshi comfort food in Central, Hong Kong. Slow-cooked. Real ingredients. Halal-friendly. A table set for everyone.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>G/F, 29 Aberdeen Street</li>
+          <li>Central, Hong Kong</li>
+          <li>6 min · Sheung Wan MTR A2</li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&destination=G%2FF,+29+Aberdeen+Street,+Central,+Hong+Kong" target="_blank" rel="noopener">Directions →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon, Wed–Sun</li>
+          <li>11:30–15:00 lunch</li>
+          <li>17:30–21:30 dinner</li>
+          <li style="color:var(--spice-light);">Closed Tuesdays</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener">Book a table</a></li>
+          <li><a href="#delivery">Order delivery</a></li>
+          <li><a href="#community">Host an event</a></li>
+          <li><a href="tel:+85200000000">+852 0000 0000</a></li>
+          <li><a href="https://wa.me/85200000000">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span id="year"></span> Priyo Shaad. All rights reserved. · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+      <div>Made with care in Hong Kong · প্রিয় স্বাদ</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     STICKY MOBILE BOOKING BAR
+     ============================================================ -->
+<div class="mobile-cta-bar" role="navigation" aria-label="Quick actions">
+  <a href="#menu" class="btn btn-secondary" data-event="view_menu">Menu</a>
+  <a href="tel:+85200000000" class="btn btn-tertiary" data-event="call">Call</a>
+  <a href="https://book.bistrochat.com/priyo-shaad" target="_blank" rel="noopener" class="btn btn-primary" data-event="book_table">Book</a>
+</div>
+
+<script>
+/* ============================================================
+   MENU DATA (CMS-ready schema)
+   In production, this would come from a headless CMS
+   (Sanity, Contentful, Strapi) with the same shape.
+   ============================================================ */
+const menuData = [
+  // STREET FOOD
+  { id: 1, cat: 'street', name: 'Fuchka', bn: 'ফুচকা', desc: 'Crispy hollow puris filled with spiced tamarind water, chickpeas, potato, coriander. The Bangladeshi street snack.', price: '68', tags: ['veg','spicy'] },
+  { id: 2, cat: 'street', name: 'Piyaju', bn: 'পিয়াজু', desc: 'Red lentil fritters with onion and green chilli — a Dhaka monsoon favourite.', price: '58', tags: ['veg','vegan'] },
+  { id: 3, cat: 'street', name: 'Beguni', bn: 'বেগুনি', desc: 'Thin-sliced eggplant in gram flour batter, golden-fried.', price: '52', tags: ['veg','vegan'] },
+  { id: 4, cat: 'street', name: "Aloo'r Chop", bn: 'আলুর চপ', desc: 'Mashed potato croquettes stuffed with spiced mince or peas.', price: '48', tags: ['veg'] },
+  { id: 5, cat: 'street', name: 'Jali Kabab', bn: 'জালি কাবাব', desc: 'Net-like woven kebab of chicken and egg, delicate and aromatic.', price: '88', tags: ['halal'] },
+
+  // VEGETABLES & DAL
+  { id: 10, cat: 'veg', name: 'Shobji Jhol', bn: 'সবজি ঝোল', desc: 'Light vegetable curry with potato, pumpkin, eggplant, drumstick.', price: '78', tags: ['veg','vegan'] },
+  { id: 11, cat: 'veg', name: 'Shobji Bhaji', bn: 'সবজি ভাজি', desc: 'Dry-style mixed vegetable stir-fry tempered with panch phoron.', price: '72', tags: ['veg','vegan'] },
+  { id: 12, cat: 'veg', name: 'Patla Dal', bn: 'পাতলা ডাল', desc: 'Thin Bengali-style yellow dal tempered with cumin and dried chilli.', price: '48', tags: ['veg','vegan'] },
+  { id: 13, cat: 'veg', name: 'Bhuna Dal', bn: 'ভুনা ডাল', desc: 'Slow-roasted dal cooked down to a rich, creamy consistency.', price: '58', tags: ['veg'] },
+  { id: 14, cat: 'veg', name: 'Bhorta', bn: 'ভর্তা', desc: 'Mashed seasonal vegetables (baigan / karela / tomato) with mustard oil.', price: '58', tags: ['veg','vegan','spicy'] },
+
+  // MEAT
+  { id: 20, cat: 'meat', name: 'Home-style Chicken Curry', bn: 'মুরগির ঝোল', desc: 'Country chicken simmered in onion-ginger-garlic gravy — the Sunday-lunch curry.', price: '128', tags: ['halal','spicy'] },
+  { id: 21, cat: 'meat', name: 'Mutton Curry', bn: 'মটন কারি', desc: 'Slow-cooked goat curry with whole spices.', price: '168', tags: ['halal'] },
+  { id: 22, cat: 'meat', name: 'Kala Bhuna', bn: 'কালা ভুনা', desc: 'Slow-cooked beef in Bangladeshi spiced reduced gravy — dark, intense, falling apart.', price: '158', tags: ['halal','spicy'] },
+
+  // SEAFOOD
+  { id: 30, cat: 'seafood', name: 'Shrimp Dopeaja', bn: 'চিংড়ি দোপেয়াজা', desc: 'Prawns in a thick onion gravy, Chittagong style.', price: '138', tags: ['spicy','lowcarb'] },
+  { id: 31, cat: 'seafood', name: 'Shrimp Malai Curry', bn: 'চিংড়ি মালাই', desc: 'Tiger prawns in a coconut milk gravy — mild, fragrant, coastal.', price: '168', tags: ['lowcarb'] },
+  { id: 32, cat: 'seafood', name: 'Tiger Prawns', bn: 'বাঘা চিংড়ি', desc: 'Char-grilled or curry style — market price.', price: 'MP', tags: [] },
+  { id: 33, cat: 'seafood', name: 'Seasonal Fish of the Day', bn: 'আজকের মাছ', desc: 'Ask staff — typically hilsa, pabda, or rui when available.', price: 'MP', tags: [] },
+
+  // RICE & BREADS
+  { id: 40, cat: 'rice', name: 'Basmati Rice', bn: 'বাসমতি চাল', desc: 'Steamed long-grain basmati.', price: '28', tags: ['veg'] },
+  { id: 41, cat: 'rice', name: 'Chinigura Rice', bn: 'চিনিগুড়া চাল', desc: 'Fragrant short-grain rice from Bangladesh.', price: '38', tags: ['veg'] },
+  { id: 42, cat: 'rice', name: 'Naan', bn: 'নান', desc: 'Tandoor-baked white naan.', price: '22', tags: ['veg'] },
+  { id: 43, cat: 'rice', name: 'Garlic Butter Naan', bn: 'রসুন নান', desc: 'Naan brushed with garlic butter.', price: '28', tags: ['veg'] },
+  { id: 44, cat: 'rice', name: 'Luchi', bn: 'লুচি', desc: 'Deep-fried puffed bread, traditional with dal.', price: '24', tags: ['veg'] },
+
+  // DESSERT & DRINKS
+  { id: 50, cat: 'dessert', name: 'Mango Kulfi', bn: 'আম কুলফি', desc: 'Frozen cardamom-saffron mango cream — the birthday-dessert option.', price: '58', tags: ['veg'] },
+  { id: 51, cat: 'dessert', name: 'Borhani', bn: 'বোরহানি', desc: 'Spiced yoghurt drink with mint and cumin — cooling after a curry.', price: '38', tags: [] },
+  { id: 52, cat: 'dessert', name: 'Cha', bn: 'চা', desc: 'Milk tea, Bangladeshi style.', price: '28', tags: ['veg'] },
+  { id: 53, cat: 'dessert', name: 'Lemon Mint', bn: 'লেবু পানীয়', desc: 'Fresh lemonade with mint.', price: '32', tags: ['veg','vegan'] },
+  { id: 54, cat: 'dessert', name: 'Mishti Doi', bn: 'মিষ্টি দই', desc: 'Sweet caramelised yoghurt — Bengal\'s classic dessert.', price: '48', tags: ['veg'] },
+  { id: 55, cat: 'dessert', name: 'Seasonal Fruit Custard', bn: 'ফলের কাস্টার্ড', desc: 'Custard with seasonal fruit — confirm availability.', price: '45', tags: ['veg'] }
+];
+
+const tagMap = {
+  veg: { label: 'Veg', class: 'veg' },
+  vegan: { label: 'Vegan', class: 'vegan' },
+  halal: { label: 'Halal', class: 'halal' },
+  spicy: { label: 'Spicy', class: 'spicy' },
+  lowcarb: { label: 'Low-carb', class: 'lowcarb' }
+};
+
+const sectionMeta = {
+  street:   { en: 'Signature Street Food', bn: 'স্ট্রিট ফুড' },
+  veg:      { en: 'Vegetables & Dal', bn: 'সবজি ও ডাল' },
+  meat:     { en: 'Meat', bn: 'মাংস' },
+  seafood:  { en: 'Seafood', bn: 'মাছ' },
+  rice:     { en: 'Rice & Breads', bn: 'ভাত ও রুটি' },
+  dessert:  { en: 'Dessert & Drinks', bn: 'মিষ্টি ও পানীয়' }
+};
+
+/* ============================================================
+   MENU RENDER + FILTER
+   ============================================================ */
+const menuContent = document.getElementById('menuContent');
+const filterBtns = document.querySelectorAll('.filter-btn');
+const menuSearch = document.getElementById('menuSearch');
+let currentFilter = 'all';
+let currentSearch = '';
+
+function renderMenu() {
+  const filtered = menuData.filter(item => {
+    const matchCat = currentFilter === 'all' || item.cat === currentFilter;
+    const q = currentSearch.toLowerCase().trim();
+    const matchSearch = !q ||
+      item.name.toLowerCase().includes(q) ||
+      item.bn.includes(q) ||
+      item.desc.toLowerCase().includes(q) ||
+      item.tags.some(t => t.includes(q));
+    return matchCat && matchSearch;
+  });
+
+  if (filtered.length === 0) {
+    menuContent.innerHTML = '<div class="menu-empty">No dishes match your search. Try "dal", "vegan", or "kala bhuna".</div>';
+    return;
+  }
+
+  // Group by category
+  const groups = {};
+  filtered.forEach(item => {
+    if (!groups[item.cat]) groups[item.cat] = [];
+    groups[item.cat].push(item);
+  });
+
+  const order = ['street','veg','meat','seafood','rice','dessert'];
+  let html = '';
+  order.forEach(cat => {
+    if (!groups[cat]) return;
+    const meta = sectionMeta[cat];
+    html += `<div class="menu-section">
+      <div class="menu-section-title">
+        <span class="en">${meta.en}</span>
+        <span class="bn bengali">${meta.bn}</span>
+      </div>
+      <div class="menu-items">`;
+    groups[cat].forEach(item => {
+      const tagHtml = item.tags.map(t => {
+        const tag = tagMap[t];
+        return tag ? `<span class="tag ${tag.class}">${tag.label}</span>` : '';
+      }).join('');
+      html += `
+        <div class="menu-item">
+          <div class="menu-item-body">
+            <h4>${item.name} <span class="bn-name bengali">${item.bn}</span></h4>
+            <p class="desc">${item.desc}</p>
+            <div class="tags">${tagHtml}</div>
+          </div>
+          <div class="menu-item-price">${item.price === 'MP' ? 'MP' : 'HK$' + item.price}</div>
+        </div>`;
+    });
+    html += `</div></div>`;
+  });
+  menuContent.innerHTML = html;
+}
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderMenu();
+    trackEvent('menu_filter', { filter: currentFilter });
+  });
+});
+
+menuSearch.addEventListener('input', (e) => {
+  currentSearch = e.target.value;
+  renderMenu();
+});
+
+renderMenu();
+
+/* ============================================================
+   FAQ ACCORDION
+   ============================================================ */
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+/* ============================================================
+   MOBILE NAV
+   ============================================================ */
+const navToggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+navToggle.addEventListener('click', () => {
+  mobileMenu.classList.add('open');
+  navToggle.setAttribute('aria-expanded', 'true');
+  document.body.style.overflow = 'hidden';
+});
+mobileMenuClose.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ============================================================
+   GALLERY LIGHTBOX
+   ============================================================ */
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxClose = document.getElementById('lightboxClose');
+
+document.querySelectorAll('.gallery-item').forEach(item => {
+  item.addEventListener('click', () => {
+    lightboxImg.src = item.dataset.full;
+    lightboxImg.alt = item.querySelector('img').alt;
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  });
+});
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+lightboxClose.addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+/* ============================================================
+   FORMS (demo only — wire to backend / email service)
+   ============================================================ */
+const groupForm = document.getElementById('groupForm');
+const eventForm = document.getElementById('eventForm');
+
+groupForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const msg = document.getElementById('formMsg');
+  msg.textContent = 'Thank you — we\'ll reply within 24 hours. For immediate booking, please use Bistrochat above.';
+  msg.style.color = 'var(--forest)';
+  trackEvent('group_enquiry_submit', { form: 'group' });
+  groupForm.reset();
+});
+
+eventForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const msg = document.getElementById('eventMsg');
+  msg.textContent = 'Thank you — we\'ll be in touch within 24 hours about your event.';
+  msg.style.color = 'var(--forest)';
+  trackEvent('event_enquiry_submit', { form: 'event' });
+  eventForm.reset();
+});
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+const revealEls = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add('visible'));
+}
+
+/* ============================================================
+   ANALYTICS (placeholder — replace with GA4 / Plausible / etc.)
+   ============================================================ */
+function trackEvent(name, params = {}) {
+  // Wire to your analytics: gtag('event', name, params) or plausible(name, { props: params })
+  console.log('[analytics]', name, params);
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', name, params);
+  }
+}
+
+document.querySelectorAll('[data-event]').forEach(el => {
+  el.addEventListener('click', () => {
+    trackEvent(el.dataset.event, { label: el.textContent.trim().slice(0,50) });
+  });
+});
+
+/* ============================================================
+   YEAR
+   ============================================================ */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ============================================================
+   SMOOTH SCROLL OFFSET for sticky nav
+   ============================================================ */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    if (id.length > 1) {
+      const target = document.querySelector(id);
+      if (target) {
+        e.preventDefault();
+        const top = target.getBoundingClientRect().top + window.scrollY - 80;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    }
+  });
+});
+</script>
+
+</body>
+</html>
